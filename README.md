@@ -22,8 +22,8 @@ A piano accompanist for vocal warm-ups. Choose an exercise (Do-Re-Mi-Fa-Sol-Fa-M
   再生中にキーを戻す・進める（ボタンかキーの一覧）
 - **Practice sets**: several sets (e.g. by purpose, voice type, or person), exercises play one after another; **Export / Import** all sets as one JSON file
   練習セットを複数持てる（目的・声種・人ごとなど）。続けて再生。すべてのセットを 1 つの JSON ファイルで**エクスポート・インポート**
-- **Installable PWA**, works offline after the first visit; English / Japanese UI (`/vocalladder/ja/`, `?lang=en|ja`)
-  ホーム画面に追加でき、オフラインでも動作。英語・日本語
+- **Installable PWA**; English / Japanese UI (`/vocalladder/ja/`, `?lang=en|ja`)
+  ホーム画面に追加でき、英語・日本語
 
 ### Pattern notation / パターンの書き方
 

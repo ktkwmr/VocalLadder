@@ -38,7 +38,7 @@ export default {
   <li><a href="#mine">Saving your own patterns</a></li>
   <li><a href="#share">Sharing sets as a file</a></li>
   <li><a href="#phone">On a phone</a></li>
-  <li><a href="#offline">Saving, installing, and offline use</a></li>
+  <li><a href="#saving">Saving and installing</a></li>
 </ol></nav>
 
 <h2 id="quick">Start in three steps</h2>
@@ -128,11 +128,11 @@ export default {
 </figure>
 <p>While it plays, the app asks the phone to keep the screen on. If you hear nothing on an iPhone, check the volume, and turn off silent mode if it is on.</p>
 
-<h2 id="offline">Saving, installing, and offline use</h2>
+<h2 id="saving">Saving and installing</h2>
 <ul>
   <li>Your sets and patterns are saved in this browser on this device. They are not sent anywhere. Use Export to keep a copy or to move them to another device.</li>
   <li>⚙ → <b>Delete all saved data</b> returns the app to how it looks when first opened.</li>
-  <li>To use it like an app, add it to your home screen: on an iPhone, Share → Add to Home Screen; on Android or a computer, use “Install app” in the browser menu. After you have opened it once, it also works offline.</li>
+  <li>To use it like an app, add it to your home screen: on an iPhone, Share → Add to Home Screen; on Android or a computer, use “Install app” in the browser menu.</li>
 </ul>
 `,
   },
@@ -154,7 +154,7 @@ export default {
   <li><a href="#mine">オリジナルのパターンを保存する</a></li>
   <li><a href="#share">セットをファイルで共有する</a></li>
   <li><a href="#phone">スマホで使う</a></li>
-  <li><a href="#offline">保存・インストール・オフライン</a></li>
+  <li><a href="#saving">保存とインストール</a></li>
 </ol></nav>
 
 <h2 id="quick">3 ステップではじめる</h2>
@@ -244,11 +244,11 @@ export default {
 </figure>
 <p>再生中は、画面が消えないようにスマホに頼みます。iPhone で音が出ないときは、音量を確かめ、消音モードになっていれば解除してください。</p>
 
-<h2 id="offline">保存・インストール・オフライン</h2>
+<h2 id="saving">保存とインストール</h2>
 <ul>
   <li>セットとマイパターンは、この端末のこのブラウザに保存されます。どこにも送られません。控えを残したり別の端末に移したりするときは、エクスポートを使います。</li>
   <li>⚙ の <b>保存した情報をすべて削除</b> で、初めて開いたときの状態に戻ります。</li>
-  <li>アプリのように使うには、ホーム画面に追加します。iPhone は「共有 → ホーム画面に追加」、Android やパソコンはブラウザのメニューの「アプリをインストール」です。一度開けば、オフラインでも使えます。</li>
+  <li>アプリのように使うには、ホーム画面に追加します。iPhone は「共有 → ホーム画面に追加」、Android やパソコンはブラウザのメニューの「アプリをインストール」です。</li>
 </ul>
 `,
   },

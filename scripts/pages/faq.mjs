@@ -49,10 +49,6 @@ const EN = [
     q: "How do I start over?",
     a: "Open ⚙ → Delete all saved data. Your sets, saved patterns, and settings are deleted, and the app returns to how it looks when first opened. Export first if you want to keep anything.",
   },
-  {
-    q: "Does it work offline?",
-    a: "Yes. After you have opened it once, it works without a connection. You can also add it to your home screen (on an iPhone: Share → Add to Home Screen; on Android, from the browser menu).",
-  },
 ];
 
 const JA = [
@@ -104,10 +100,6 @@ const JA = [
     q: "最初からやり直すには？",
     a: "⚙ の「保存した情報をすべて削除」を選びます。セット・マイパターン・設定が消え、初めて開いたときの状態に戻ります。残したいものがあれば、先にエクスポートしてください。",
   },
-  {
-    q: "オフラインで使えますか？",
-    a: "はい。一度アプリを開くと、通信なしでも使えます。ホーム画面に追加することもできます（iPhone・iPad は「共有 → ホーム画面に追加」、Android はブラウザのメニューから）。",
-  },
 ];
 
 const list = (items) => `<dl class="faq">\n${items.map((x) => `  <dt>${x.q}</dt>\n  <dd>${x.a}</dd>`).join("\n")}\n</dl>`;
@@ -120,7 +112,7 @@ export default {
     heading: "Frequently asked questions",
     nav: "FAQ",
     description:
-      "Answers to common questions about Vocal Ladder: what the start and end keys mean, keys for low voices, your own patterns, sharing sets as a file, playing a whole set, sound on iPhone, offline use, and privacy.",
+      "Answers to common questions about Vocal Ladder: what the start and end keys mean, keys for low voices, your own patterns, sharing sets as a file, playing a whole set, sound on iPhone, and privacy.",
     faq: EN,
     body: () => `<p class="lead">Short answers to common questions. For step-by-step instructions, see the <a href="../guide/">guide</a>.</p>\n${list(EN)}`,
   },
@@ -129,7 +121,7 @@ export default {
     heading: "よくある質問",
     nav: "よくある質問",
     description:
-      "Vocal Ladder についてのよくある質問。開始キー・終了キーの意味、低い声のキーの選び方、オリジナルのパターン、ファイルでのセットの共有、セットの連続再生、iPhone の音、オフライン、プライバシーについて。",
+      "Vocal Ladder についてのよくある質問。開始キー・終了キーの意味、低い声のキーの選び方、オリジナルのパターン、ファイルでのセットの共有、セットの連続再生、iPhone の音、プライバシーについて。",
     faq: JA,
     body: () => `<p class="lead">よくある質問への短い回答です。詳しい手順は<a href="../guide/">使い方ガイド</a>をご覧ください。</p>\n${list(JA)}`,
   },
