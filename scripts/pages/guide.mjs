@@ -20,6 +20,7 @@ const img = (lang, name, alt, { half } = {}) => {
 
 export default {
   slug: "guide",
+  modified: "2026-12-08",
   en: {
     title: "How to Use Vocal Ladder: Vocal Warm-up Scales on the Piano",
     heading: "How to use Vocal Ladder",

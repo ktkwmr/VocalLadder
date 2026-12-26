@@ -75,6 +75,7 @@ ${EXAMPLES.map((x) => {
 
 export default {
   slug: "patterns",
+  modified: "2026-10-25",
   en: {
     title: "Writing Your Own Vocal Warm-up Patterns with Numbers",
     heading: "Writing your own warm-up patterns",

@@ -7,7 +7,7 @@ const EN = [
   },
   {
     q: "Is anything sent to a server? Does it use the microphone?",
-    a: 'No to both. The piano sound is made in your browser, your sets are saved only in your browser, and the app never listens to you. See the <a href="../privacy/">privacy policy</a>.',
+    a: 'No to both. The piano sound is made in your browser, your sets are saved only in your browser, and the app never listens to you. See the <a href="/privacy/#vocalladder">privacy policy</a>.',
   },
   {
     q: "What is the “key” in the start and end keys?",
@@ -58,7 +58,7 @@ const JA = [
   },
   {
     q: "サーバーに何か送られますか？マイクは使いますか？",
-    a: 'どちらも「いいえ」です。ピアノの音はブラウザの中で作り、セットはブラウザの中だけに保存します。アプリが歌声を聞くこともありません。<a href="../privacy/">プライバシーポリシー</a>をご覧ください。',
+    a: 'どちらも「いいえ」です。ピアノの音はブラウザの中で作り、セットはブラウザの中だけに保存します。アプリが歌声を聞くこともありません。<a href="/ja/privacy/#vocalladder">プライバシーポリシー</a>をご覧ください。',
   },
   {
     q: "開始キー・終了キーの「キー」とは何ですか？",
@@ -106,6 +106,7 @@ const list = (items) => `<dl class="faq">\n${items.map((x) => `  <dt>${x.q}</dt>
 
 export default {
   slug: "faq",
+  modified: "2026-12-08",
   faq: true,
   en: {
     title: "Vocal Ladder FAQ",
