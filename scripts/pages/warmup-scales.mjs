@@ -70,6 +70,7 @@ ${SOURCES.map(([url, title]) => `  <li><a href="${url}" rel="noopener">${title}<
 
 export default {
   slug: "warmup-scales",
+  modified: "2026-10-25",
   en: {
     title: "Vocal Warm-up Scales: Moving Up a Half Step and Choosing Your Range",
     heading: "Warm-up scales that move a half step at a time",

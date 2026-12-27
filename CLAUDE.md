@@ -27,7 +27,9 @@
 - 記事は `scripts/pages/<slug>.mjs`（guide・patterns・warmup-scales・faq、`build-pages.mjs` の `PAGES`）。記事の表と例は手で書かず、`scripts/pages/vocal.mjs` がアプリの `index.html` から読み込む値（`PRESETS`・`noteName`・`parsePattern`・`CUE_BEATS`）で計算する。アプリのパターンや音の読み方を変えたら記事の本文も見直す（読めなくなるとビルドが止まる）。
 - 記事を追加・変更したら、PR のプレビューで人間が内容を確認してからマージする（ベースライン §10-7）。確認してほしい点と Claude の校閲（§10-9）を `docs/article-review.md` に書き、PR 本文にも載せる。見た目を変えたら `node scripts/render-guide-images.mjs` で画面写真を撮り直す。
 - 利用状況の計測（Cloudflare Zaraz → GA4、同意バナーで同意した人だけ。ベースライン §17）: `usage-events.js`（ベースラインの雛形のコピー。タップ `vl_tap`・設定の変更 `vl_change`・滞在時間 `vl_engaged`）と、主な機能の `track()`（`index.html` の `playFrom()`・`stop()`・エクスポート・インポート）。セット・練習・マイパターンの名前とパターンの音（`setName`・`nameInput`・`patInput`・`patName`）、エクスポートしたファイルの中身は送らない。イベントを足したら `docs/analytics.md` の表と GA4 のカスタム定義、送る内容を変えたらプライバシーの説明も直す。
-- 外部ホストを足したら `public/_headers` の CSP と、プライバシーの説明（`scripts/pages/privacy.mjs`、アプリ内の `privacy.body`、README）を同じ PR で直す。
+- 外部ホストを足したら `public/_headers` の CSP と、プライバシーの説明（アプリ内の `privacy.body`、README）を同じ PR で直し、`ktkwmr/ktkwmr.com` の `scripts/pages/app-notes.mjs`（ポリシーの元データ）を直す PR も出す。
 - トップページ（https://ktkwmr.com/）のアプリ一覧に載せたら、アプリ名・説明・アイコン・記事を変えたときに `ktkwmr/ktkwmr.com` の `scripts/pages/home.mjs` を直す PR を別に出す（ベースライン §2-16）。
 - 作業はブランチ → PR → Cloudflare のプレビュービルド確認 → squash マージ。
 - 本番サイト・Cloudflare 管理画面・外部 CDN にはこの環境から届かないことが多い。確かめられなかったことは「未確認」と書き、ユーザーに確認手順を伝える。
+- 運営者情報とプライバシーポリシーは全アプリ共通の 1 ページ（`ktkwmr/ktkwmr.com` の `/about/`・`/privacy/`。2026-12-26 に統合）。このアプリの分は `/privacy/#vocalladder` に出る。`/vocalladder/about/`・`/vocalladder/privacy/` は `public/_redirects` で転送する。
+- 記事の内容を変えたら、そのページの `modified`（`scripts/pages/<slug>.mjs`）も直す。見出しの下の更新日、JSON-LD、sitemap の `lastmod` に出る。
